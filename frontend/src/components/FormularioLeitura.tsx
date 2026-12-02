@@ -49,7 +49,7 @@ function FormularioLeitura({ onCadastrar }: FormularioLeituraProps) {
 
       <label htmlFor="mes">Mês de referência</label>
       <input
-        type="month"
+        type="date"
         id="mes"
         value={mes}
         onChange={(event) => setMes(event.target.value)}
