@@ -29,7 +29,6 @@ function TabelaLeituras({ leituras, onExcluir }: TabelaLeiturasProps) {
                 <td>{leitura.mes}</td>
                 <td>{leitura.consumo.toLocaleString("pt-BR")}</td>
                 <td>
-                  {" "}
                   <button
                     type="button"
                     onClick={() => onExcluir(leitura.id)}
