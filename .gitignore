@@ -1,0 +1,25 @@
+
+# Dependências do Node.js
+node_modules/
+
+# Arquivos gerados pelo Vite
+dist/
+
+# Arquivos temporários do TypeScript
+*.tsbuildinfo
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de editores
+.vscode/
+.idea/
