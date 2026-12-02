@@ -1,64 +1,98 @@
-# Merx Energy Monitor
+# ⚡ Merx Energy Monitor
 
-Aplicação web desenvolvida para a Merx, com o objetivo de registrar e acompanhar o consumo mensal de energia elétrica dos clientes.
+Aplicação web para registrar e acompanhar o consumo mensal de energia elétrica de clientes, com totais calculados automaticamente por cliente e no geral.
 
-## Funcionalidades
+Desenvolvida para a **Merx**.
 
-- Cadastro de leituras de energia.
-- Registro do nome do cliente, mês de referência e consumo em kWh.
-- Listagem das leituras cadastradas.
-- Cálculo do consumo total geral.
-- Cálculo do consumo total individual por cliente.
-- Exclusão de leituras.
-- Armazenamento dos dados no navegador utilizando localStorage.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,typescript,vite,css,github&perline=5" alt="Tecnologias utilizadas"/>
+</p>
 
-## Tecnologias utilizadas
+<!-- Dica: adicione aqui um print ou GIF da aplicação funcionando -->
+<!-- ![Demonstração do Merx Energy Monitor](./docs/demo.png) -->
 
-- React
-- TypeScript
-- Vite
-- CSS
+## 📋 Sobre o projeto
 
-## Como executar o projeto
+O Merx Energy Monitor permite cadastrar leituras de consumo informando cliente, mês de referência e kWh consumidos. A partir desses registros, o sistema exibe o consumo total geral e o total individual de cada cliente, facilitando o acompanhamento do uso de energia ao longo do tempo.
 
-**1. Clone o repositório:**
+## ✨ Funcionalidades
 
-```bash
-git clone URL_DO_REPOSITORIO
-```
+- Cadastro de leituras de energia (cliente, mês de referência e consumo em kWh)
+- Listagem de todas as leituras cadastradas
+- Cálculo do consumo total geral
+- Cálculo do consumo total por cliente
+- Exclusão de leituras
+- Persistência dos dados no navegador via `localStorage`
 
-**2. Entre na pasta do frontend:**
+## 🛠️ Tecnologias
 
-```bash
-cd merx-energy-monitor/frontend
-```
+| Tecnologia | Uso |
+|---|---|
+| [React](https://react.dev/) | Construção da interface |
+| [TypeScript](https://www.typescriptlang.org/) | Tipagem estática |
+| [Vite](https://vitejs.dev/) | Ambiente de desenvolvimento e build |
+| CSS | Estilização |
 
-**3. Instale as dependências:**
+## ✅ Pré-requisitos
 
-```bash
-npm install
-```
+- [Node.js](https://nodejs.org/) 18 ou superior
+- npm (já incluído com o Node.js)
+- Git
 
-**4. Inicie a aplicação:**
+## 🚀 Como executar
 
-```bash
-npm run dev
-```
+1. Clone o repositório:
 
-**5. Acesse no navegador o endereço indicado pelo terminal, normalmente:**
+   ```bash
+   git clone URL_DO_REPOSITORIO
+   ```
 
-```text
-http://localhost:5173
-```
+2. Acesse a pasta do frontend:
 
-## Gerar versão de produção
+   ```bash
+   cd merx-energy-monitor/frontend
+   ```
 
-Para verificar e compilar o projeto:
+3. Instale as dependências:
 
-```bash
-npm run build
-```
+   ```bash
+   npm install
+   ```
 
-## Armazenamento
+4. Inicie o servidor de desenvolvimento:
 
-Os dados são armazenados localmente no navegador por meio do localStorage. Portanto, permanecem salvos após atualizar a página no mesmo navegador.
+   ```bash
+   npm run dev
+   ```
+
+5. Abra no navegador o endereço exibido no terminal, normalmente:
+
+   ```text
+   http://localhost:5173
+   ```
+
+## 📜 Scripts disponíveis
+
+| Comando | Descrição |
+|---|---|
+| `npm run dev` | Inicia a aplicação em modo de desenvolvimento |
+| `npm run build` | Verifica os tipos e gera a versão de produção |
+| `npm run preview` | Visualiza localmente a versão de produção |
+
+## 💾 Armazenamento de dados
+
+Os dados ficam salvos no `localStorage` do navegador, então permanecem após atualizar a página. Como o armazenamento é local, as leituras ficam disponíveis apenas no mesmo navegador e dispositivo, e são perdidas se os dados do navegador forem limpos.
+
+## 🔮 Próximos passos
+
+- [ ] Edição de leituras já cadastradas
+- [ ] Filtro por cliente e por mês
+- [ ] Gráficos de consumo ao longo do tempo
+- [ ] Validação de campos e tratamento de duplicidade
+- [ ] Integração com um back-end e banco de dados
+
+## 👩‍💻 Autora
+
+**Thamires Vitória Muniz da Silva**
+
+[LinkedIn](URL_DO_LINKEDIN) · [GitHub](URL_DO_GITHUB)
