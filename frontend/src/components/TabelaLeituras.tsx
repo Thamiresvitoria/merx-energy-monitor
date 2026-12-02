@@ -26,7 +26,7 @@ function TabelaLeituras({ leituras, onExcluir }: TabelaLeiturasProps) {
             {leituras.map((leitura) => (
               <tr key={leitura.id}>
                 <td>{leitura.cliente}</td>
-                <td>{leitura.mes}</td>
+                <td>{leitura.mes.split('-').reverse().join('/')}</td>
                 <td>{leitura.consumo.toLocaleString("pt-BR")}</td>
                 <td>
                   <button
@@ -39,7 +39,6 @@ function TabelaLeituras({ leituras, onExcluir }: TabelaLeiturasProps) {
           </tbody>
         </table>
       )}
-      ;
     </section>
   );
 }

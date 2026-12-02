@@ -31,6 +31,7 @@ function FormularioLeitura({ onCadastrar }: FormularioLeituraProps) {
     setConsumo("");
   }
 
+  
   return (
     <form className="formulario" onSubmit={enviarFormulario}>
       <h2>Cadastrar leitura</h2>
@@ -46,7 +47,7 @@ function FormularioLeitura({ onCadastrar }: FormularioLeituraProps) {
 
       <label htmlFor="mes">Mês de referência</label>
       <input
-        type="month"
+        type="date"
         id="consumo"
         value={mes}
         onChange={(event) => setMes(event.target.value)}
