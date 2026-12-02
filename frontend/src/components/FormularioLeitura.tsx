@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import type { FormEvent } from "react";
 
@@ -6,32 +7,32 @@ type FormularioLeituraProps = {
 };
 
 function FormularioLeitura({ onCadastrar }: FormularioLeituraProps) {
-
-  // Cada campo possui seu estado próprio. Quando digitar, o estado é atualizado.
   const [cliente, setCliente] = useState("");
   const [mes, setMes] = useState("");
   const [consumo, setConsumo] = useState("");
 
   function enviarFormulario(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault;
+    event.preventDefault();
 
-    if (!cliente.trim() || !mes || !consumo) {
+    if (!cliente.trim() || !mes || !consumo.trim()) {
       alert("Preencha todos os campos.");
       return;
     }
 
-    if (Number(consumo) <= 0) {
-      alert("O consumo deve ser maior que zero.");
+    const consumoNumerico = Number(consumo);
+
+    if (!Number.isFinite(consumoNumerico) || consumoNumerico <= 0) {
+      alert("O consumo deve ser um número maior que zero.");
+      return;
     }
 
-    onCadastrar(cliente.trim(), mes, Number(consumo));
+    onCadastrar(cliente.trim(), mes, consumoNumerico);
 
     setCliente("");
     setMes("");
     setConsumo("");
   }
 
-  
   return (
     <form className="formulario" onSubmit={enviarFormulario}>
       <h2>Cadastrar leitura</h2>
@@ -43,28 +44,31 @@ function FormularioLeitura({ onCadastrar }: FormularioLeituraProps) {
         value={cliente}
         onChange={(event) => setCliente(event.target.value)}
         placeholder="Digite o nome do cliente"
+        required
       />
 
       <label htmlFor="mes">Mês de referência</label>
       <input
-        type="date"
-        id="consumo"
+        type="month"
+        id="mes"
         value={mes}
         onChange={(event) => setMes(event.target.value)}
+        required
       />
 
-      <label htmlFor="consumo"> Consumo (kWh) </label>
+      <label htmlFor="consumo">Consumo (kWh)</label>
       <input
         type="number"
         id="consumo"
-        min="0"
+        min="0.01"
         step="0.01"
         value={consumo}
         onChange={(event) => setConsumo(event.target.value)}
         placeholder="Ex.: 1500"
+        required
       />
 
-      <button type="submit"> Registar leitura</button>
+      <button type="submit">Registrar leitura</button>
     </form>
   );
 }
